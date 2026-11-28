@@ -234,6 +234,13 @@ window.MENU_DATA = [
     category: "Cervezas",
     items: [
       {
+        name: "Cuba de Corona",
+        price: "16,50",
+        description: "6 cervezas Corona · sal · limón",
+        tag: "Nuevo",
+        image: "cuba-corona.webp"
+      },
+      {
         name: "Michelada con Corona",
         price: "5",
         description: "Cerveza Corona · limón · sal · hielo",

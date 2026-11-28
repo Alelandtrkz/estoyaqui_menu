@@ -95,6 +95,7 @@ Las fotografías reemplazadas pueden conservarse en `img-source/archive/`; el co
 
 ### Cervezas
 
+- `cuba-corona.webp`
 - `michelada-corona.webp`
 - `michelada-heineken.webp`
 - `heineken.webp`
