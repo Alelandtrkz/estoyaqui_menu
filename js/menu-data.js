@@ -4,58 +4,58 @@ window.MENU_DATA = [
     items: [
       {
         name: "Napolitana",
-        price: "8,20",
+        price: "9,20",
         description: "Milanesa de carne a doble cocción · salsa napolitana · papas fritas · ensalada",
         tag: "Nuevo",
         image: "napolitana.webp"
       },
       {
         name: "Pollo holandés",
-        price: "8,15",
+        price: "9,15",
         description: "Ensalada · pollo relleno · salsa holandesa · puré de papa",
         tag: "Nuevo",
         image: "pollo-a-la-napolitana.webp"
       },
       {
         name: "Carne al grill",
-        price: "6,50",
+        price: "7,50",
         description: "Filete de punta cadera 400 g · papas fritas 400 g · salsas de la casa · ensalada",
         image: "carne-al-grill.webp"
       },
       {
         name: "Carne a la plancha",
-        price: "6,50",
+        price: "7,50",
         description: "Filete de punta cadera 400 g · papas fritas 400 g · salsas de la casa · ensalada",
         image: "carne-plancha.webp"
       },
       {
         name: "Pollo al grill",
-        price: "5,50",
+        price: "6,50",
         description: "Pechuga de pollo 400 g · papas fritas 400 g · salsas de la casa · ensalada",
         image: "pollo-grill.webp"
       },
       {
         name: "Pollo a la plancha",
-        price: "5,50",
+        price: "6,50",
         description: "Pechuga de pollo 400 g · papas fritas 400 g · salsas de la casa · ensalada",
         image: "pollo-plancha.webp"
       },
       {
         name: "Tacos de pollo",
-        price: "6,00",
+        price: "7,00",
         description: "Sofrito de pollo desmenuzado · salsa ahumada · tortillas",
         image: "tacos.webp"
       },
       {
         name: "Phở Bò",
-        price: "11,25",
+        price: "12,25",
         description: "Fideos de arroz · carne · vegetales",
         tag: "Por reserva",
         image: "pho-bo.webp"
       },
       {
         name: "Ramen",
-        price: "6,50",
+        price: "7,50",
         description: "Pollo · fideos ramen · huevo cocido · champiñones",
         tag: "Por reserva",
         image: "ramen.webp"
@@ -63,7 +63,7 @@ window.MENU_DATA = [
       {
         name: "Gyozas en miel de naranja",
         orderName: "Gyozas en miel de naranja (Plato fuerte)",
-        price: "8,40",
+        price: "9,40",
         description: "Gyozas rellenas de vegetales con cerdo · salsa de anguila · ensalada · miel de naranja · aceite de perejil · aceite de sésamo",
         tag: "Nuevo",
         image: "gyozas-miel-de-naranja-plato-fuerte.webp"
@@ -76,20 +76,20 @@ window.MENU_DATA = [
       {
         name: "Gyozas en miel de naranja",
         orderName: "Gyozas en miel de naranja (Entrada)",
-        price: "7,85",
+        price: "8,85",
         description: "Gyozas rellenas de cerdo con vegetales · ensalada · salsa de soja",
         tag: "Nuevo",
         image: "gyozas-miel-de-naranja.webp"
       },
       {
         name: "Papas fritas",
-        price: "1,50",
+        price: "2,50",
         description: "400 gramos de papas",
         image: "papas-fritas.webp"
       },
       {
         name: "Salchipapa",
-        price: "3,00",
+        price: "4,00",
         description: "Papas fritas · salchicha",
         tag: "Nuevo",
         image: "salchipapa.webp",
@@ -102,68 +102,68 @@ window.MENU_DATA = [
     items: [
       {
         name: "Buchanan's en las rocas",
-        price: "11",
+        price: "11,50",
         description: "Whisky Buchanan's · hielo",
         image: "buchanans.webp"
       },
       {
         name: "Jack Honey Cola",
-        price: "10",
+        price: "10,50",
         description: "Whisky Jack Honey · Coca-Cola · hielo",
         image: "jack-honey-cola.webp"
       },
       {
         name: "Jack & Coke",
-        price: "9",
+        price: "9,50",
         description: "Whisky Jack Daniel's Old No. 7 · Coca-Cola · hielo",
         image: "jack-coke.webp"
       },
       {
         name: "Jagerbomb",
-        price: "9",
+        price: "9,50",
         description: "Jägermeister · Red Bull",
         image: "jagerbomb.webp",
         imagePosition: "25% 50%"
       },
       {
         name: "Blue Margarita",
-        price: "7",
+        price: "7,50",
         description: "Tequila · blue curaçao · triple sec · limón",
         image: "blue-margarita.webp"
       },
       {
         name: "Johnnie Walker Red Cola",
-        price: "6",
+        price: "6,50",
         description: "Whisky Johnnie Walker Red · Coca-Cola · hielo",
         image: "jw-red-cola.webp"
       },
       {
         name: "Tequila Sunrise",
-        price: "6",
+        price: "6,50",
         description: "Tequila · naranja · granadina",
         image: "tequila-sunrise.webp"
       },
       {
         name: "Johnnie Walker Red en las rocas",
-        price: "5",
+        price: "5,50",
         description: "Whisky Johnnie Walker Red · hielo",
         image: "jw-red-rocas.webp"
       },
       {
         name: "Whisky Escocés Cola",
-        price: "5",
+        price: "5,50",
         description: "Whisky Passport · Coca-Cola · hielo",
         image: "whisky-cola.webp"
       },
       {
         name: "Cuba Libre Bacardí",
-        price: "4",
+        price: "4,50",
         description: "Ron Bacardí · Coca-Cola · limón",
         image: "cuba-libre.webp"
       },
       {
         name: "Mojito",
-        price: "3,50",
+        price: "4,00",
         description: "Ron · limón · hierbabuena",
         image: "mojito.webp",
         imagePosition: "25% 50%"
@@ -175,55 +175,55 @@ window.MENU_DATA = [
     items: [
       {
         name: "Shot de Jack Honey",
-        price: "5",
+        price: "5,50",
         description: "Whisky Jack Honey",
         image: "shot-jack-honey.webp",
         imagePosition: "65% 50%"
       },
       {
         name: "Shot de Jack Daniel's Old No. 7",
-        price: "5",
+        price: "5,50",
         description: "Whisky Jack Daniel's Old No. 7",
         image: "shot-jack-daniels.webp",
         imagePosition: "65% 50%"
       },
       {
         name: "Shot de Johnnie Walker Red",
-        price: "4",
+        price: "4,50",
         description: "Whisky Johnnie Walker Red",
         image: "shot-jw-red.webp",
         imagePosition: "65% 50%"
       },
       {
         name: "Shot de Jägermeister",
-        price: "3,50",
+        price: "4,00",
         description: "Jägermeister",
         image: "shot-jager.webp",
         imagePosition: "65% 50%"
       },
       {
         name: "Shot Rojo",
-        price: "3,50",
+        price: "4,00",
         description: "Tequila · granadina · limón",
         image: "shot-rojo.webp",
         imagePosition: "70% 50%"
       },
       {
         name: "Shot Azul",
-        price: "3,50",
+        price: "4,00",
         description: "Tequila · blue curaçao · limón",
         image: "shot-azul.webp",
         imagePosition: "70% 50%"
       },
       {
         name: "Shot de Tequila",
-        price: "3",
+        price: "3,50",
         description: "Tequila · limón · sal",
         image: "shot-tequila.webp"
       },
       {
         name: "Shot de Whisky Passport",
-        price: "3",
+        price: "3,50",
         description: "Whisky Passport",
         image: "shot-passport.webp",
         imagePosition: "65% 50%"
@@ -235,50 +235,50 @@ window.MENU_DATA = [
     items: [
       {
         name: "Cuba de Corona",
-        price: "16,50",
+        price: "17,00",
         description: "6 cervezas Corona · sal · limón",
         tag: "Nuevo",
         image: "cuba-corona.webp"
       },
       {
         name: "Michelada con Corona",
-        price: "5",
+        price: "5,50",
         description: "Cerveza Corona · limón · sal · hielo",
         image: "michelada-corona.webp"
       },
       {
         name: "Michelada con Heineken",
-        price: "4,50",
+        price: "5,00",
         description: "Cerveza Heineken · limón · sal · hielo",
         image: "michelada-heineken.webp"
       },
       {
         name: "Cerveza Heineken",
-        price: "3",
+        price: "3,50",
         description: "Cerveza lager",
         image: "heineken.webp"
       },
       {
         name: "Cerveza Corona",
-        price: "2,75",
+        price: "3,25",
         description: "Cerveza Corona · hielo",
         image: "corona.webp"
       },
       {
         name: "Club Verde",
-        price: "2,50",
+        price: "3,00",
         description: "Cerveza Club Verde",
         image: "club-verde.webp"
       },
       {
         name: "Pilsener Botella",
-        price: "2,25",
+        price: "2,75",
         description: "Cerveza Pilsener botella",
         image: "pilsener-botella.webp"
       },
       {
         name: "Cerveza Pilsener Lata",
-        price: "1,75",
+        price: "2,25",
         description: "Cerveza Pilsener lata",
         image: "pilsener-lata.webp"
       }
