@@ -4,14 +4,14 @@ window.MENU_DATA = [
     items: [
       {
         name: "Napolitana",
-        price: "9,20",
+        price: "8,95",
         description: "Milanesa de carne a doble cocción · salsa napolitana · papas fritas · ensalada",
         tag: "Nuevo",
         image: "napolitana.webp"
       },
       {
         name: "Pollo holandés",
-        price: "9,15",
+        price: "8,90",
         description: "Ensalada · pollo relleno · salsa holandesa · puré de papa",
         tag: "Nuevo",
         image: "pollo-a-la-napolitana.webp"
@@ -48,7 +48,7 @@ window.MENU_DATA = [
       },
       {
         name: "Phở Bò",
-        price: "12,25",
+        price: "11,25",
         description: "Fideos de arroz · carne · vegetales",
         tag: "Por reserva",
         image: "pho-bo.webp"
