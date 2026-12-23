@@ -260,7 +260,7 @@ window.MENU_DATA = [
       },
       {
         name: "Cerveza Corona",
-        price: "2,75",
+        price: "2,35",
         description: "Cerveza Corona · hielo",
         image: "corona.webp"
       },
