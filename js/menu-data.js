@@ -76,20 +76,20 @@ window.MENU_DATA = [
       {
         name: "Gyozas en miel de naranja",
         orderName: "Gyozas en miel de naranja (Entrada)",
-        price: "8,85",
+        price: "8,35",
         description: "Gyozas rellenas de cerdo con vegetales · ensalada · salsa de soja",
         tag: "Nuevo",
         image: "gyozas-miel-de-naranja.webp"
       },
       {
         name: "Papas fritas",
-        price: "2,50",
+        price: "1,75",
         description: "400 gramos de papas",
         image: "papas-fritas.webp"
       },
       {
         name: "Salchipapa",
-        price: "4,00",
+        price: "3,25",
         description: "Papas fritas · salchicha",
         tag: "Nuevo",
         image: "salchipapa.webp",
@@ -102,56 +102,56 @@ window.MENU_DATA = [
     items: [
       {
         name: "Buchanan's en las rocas",
-        price: "11,50",
+        price: "11",
         description: "Whisky Buchanan's · hielo",
         image: "buchanans.webp"
       },
       {
         name: "Jack Honey Cola",
-        price: "10,50",
+        price: "10",
         description: "Whisky Jack Honey · Coca-Cola · hielo",
         image: "jack-honey-cola.webp"
       },
       {
         name: "Jack & Coke",
-        price: "9,50",
+        price: "9",
         description: "Whisky Jack Daniel's Old No. 7 · Coca-Cola · hielo",
         image: "jack-coke.webp"
       },
       {
         name: "Jagerbomb",
-        price: "9,50",
+        price: "9",
         description: "Jägermeister · Red Bull",
         image: "jagerbomb.webp",
         imagePosition: "25% 50%"
       },
       {
         name: "Blue Margarita",
-        price: "7,50",
+        price: "7",
         description: "Tequila · blue curaçao · triple sec · limón",
         image: "blue-margarita.webp"
       },
       {
         name: "Johnnie Walker Red Cola",
-        price: "6,50",
+        price: "6",
         description: "Whisky Johnnie Walker Red · Coca-Cola · hielo",
         image: "jw-red-cola.webp"
       },
       {
         name: "Tequila Sunrise",
-        price: "6,50",
+        price: "6",
         description: "Tequila · naranja · granadina",
         image: "tequila-sunrise.webp"
       },
       {
         name: "Johnnie Walker Red en las rocas",
-        price: "5,50",
+        price: "5",
         description: "Whisky Johnnie Walker Red · hielo",
         image: "jw-red-rocas.webp"
       },
       {
         name: "Whisky Escocés Cola",
-        price: "5,50",
+        price: "5",
         description: "Whisky Passport · Coca-Cola · hielo",
         image: "whisky-cola.webp"
       },
@@ -175,55 +175,55 @@ window.MENU_DATA = [
     items: [
       {
         name: "Shot de Jack Honey",
-        price: "5,50",
+        price: "5",
         description: "Whisky Jack Honey",
         image: "shot-jack-honey.webp",
         imagePosition: "65% 50%"
       },
       {
         name: "Shot de Jack Daniel's Old No. 7",
-        price: "5,50",
+        price: "5",
         description: "Whisky Jack Daniel's Old No. 7",
         image: "shot-jack-daniels.webp",
         imagePosition: "65% 50%"
       },
       {
         name: "Shot de Johnnie Walker Red",
-        price: "4,50",
+        price: "4",
         description: "Whisky Johnnie Walker Red",
         image: "shot-jw-red.webp",
         imagePosition: "65% 50%"
       },
       {
         name: "Shot de Jägermeister",
-        price: "4,00",
+        price: "3,50",
         description: "Jägermeister",
         image: "shot-jager.webp",
         imagePosition: "65% 50%"
       },
       {
         name: "Shot Rojo",
-        price: "4,00",
+        price: "3,50",
         description: "Tequila · granadina · limón",
         image: "shot-rojo.webp",
         imagePosition: "70% 50%"
       },
       {
         name: "Shot Azul",
-        price: "4,00",
+        price: "3,50",
         description: "Tequila · blue curaçao · limón",
         image: "shot-azul.webp",
         imagePosition: "70% 50%"
       },
       {
         name: "Shot de Tequila",
-        price: "3,50",
+        price: "3",
         description: "Tequila · limón · sal",
         image: "shot-tequila.webp"
       },
       {
         name: "Shot de Whisky Passport",
-        price: "3,50",
+        price: "3",
         description: "Whisky Passport",
         image: "shot-passport.webp",
         imagePosition: "65% 50%"
@@ -235,50 +235,50 @@ window.MENU_DATA = [
     items: [
       {
         name: "Cuba de Corona",
-        price: "17,00",
+        price: "16,50",
         description: "6 cervezas Corona · sal · limón",
         tag: "Nuevo",
         image: "cuba-corona.webp"
       },
       {
         name: "Michelada con Corona",
-        price: "5,50",
+        price: "5",
         description: "Cerveza Corona · limón · sal · hielo",
         image: "michelada-corona.webp"
       },
       {
         name: "Michelada con Heineken",
-        price: "5,00",
+        price: "4,50",
         description: "Cerveza Heineken · limón · sal · hielo",
         image: "michelada-heineken.webp"
       },
       {
         name: "Cerveza Heineken",
-        price: "3,50",
+        price: "3",
         description: "Cerveza lager",
         image: "heineken.webp"
       },
       {
         name: "Cerveza Corona",
-        price: "3,25",
+        price: "2,75",
         description: "Cerveza Corona · hielo",
         image: "corona.webp"
       },
       {
         name: "Club Verde",
-        price: "3,00",
+        price: "2,50",
         description: "Cerveza Club Verde",
         image: "club-verde.webp"
       },
       {
         name: "Pilsener Botella",
-        price: "2,75",
+        price: "2,25",
         description: "Cerveza Pilsener botella",
         image: "pilsener-botella.webp"
       },
       {
         name: "Cerveza Pilsener Lata",
-        price: "2,25",
+        price: "1,75",
         description: "Cerveza Pilsener lata",
         image: "pilsener-lata.webp"
       }
